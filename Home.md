@@ -2,7 +2,7 @@ Welcome to the PepperDashCore wiki!
 
 
 ## Description
-PepperDash Core is our base level SIMPL# utility library.  It contains elements that can be used directly in SIMPL programs, via S+ wrappers as well as elements that are used by SIMPL# Pro applications, such as Essentials.
+PepperDash Core is our base level SIMPL# utility library.  It contains elements that can be used directly in SIMPL programs, via SIMPL+ wrappers as well as elements that are used by SIMPL# Pro applications, such as Essentials.
 
 ## Because this library is so widely used, releases are tightly controlled and require peer review and approval by @ndorin or @hvolmer.  This project follows a GitFlow workflow.  Pull Requests are accepted into the develop branch from forked repos.
 
